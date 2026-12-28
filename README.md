@@ -13,8 +13,8 @@ I run **Spectre Studios**, and I spend most of my time bringing old games and mo
 
 ### Languages
 
-C#, C++, Python, Java, JavaScript and more
-ChatBBL and Cloude or whatever its called
+- C#, C++, Python, Java, JavaScript and more
+- ChatBBL and Cloude or whatever its called
 
 ### Find me
 
